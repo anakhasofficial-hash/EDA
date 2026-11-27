@@ -31,7 +31,7 @@ print(element_3)  # [[[1 2 3]
 print(element_3.ndim)   # three dimentional
 
 print(element_2.shape) # (2,4)# indicates it has 2 rows and 4 columns
-print(element_3.shape) # (3,2,4)
+print(element_3.shape) # (3,2,3)
 
 # zero based matrix
 # -----------------

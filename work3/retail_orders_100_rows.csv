@@ -1,0 +1,101 @@
+Order_ID,Product_ID,Product_Name,Category,City,Quantity,Unit_Price,Discount_Percent,Gross_Amount,Final_Amount,Payment_Method,Customer_Type,Order_Status,Shipping_Days,Customer_Rating,Sales_Channel
+1,P004,Bluetooth Speaker,Electronics,Thrissur,1,1800,10,1800,1620.0,Credit Card,New,Delivered,5,4,Marketplace
+2,P003,USB-C Hub,Electronics,Kochi,5,1400,15,7000,5950.0,UPI,New,Delivered,5,4,Website
+3,P001,Wireless Mouse,Electronics,Kannur,5,650,5,3250,3087.5,Net Banking,Returning,Delivered,3,4,Mobile App
+4,P001,Wireless Mouse,Electronics,Kozhikode,2,650,15,1300,1105.0,Debit Card,New,Delivered,1,2,Mobile App
+5,P013,Cotton T-Shirt,Clothing,Kozhikode,1,900,10,900,810.0,Net Banking,Returning,Delivered,5,4,Marketplace
+6,P004,Bluetooth Speaker,Electronics,Kottayam,4,1800,0,7200,7200.0,Debit Card,Member,Cancelled,0,4,Mobile App
+7,P007,Coffee Mug,Home & Kitchen,Kannur,1,350,0,350,350.0,Credit Card,Returning,Delivered,1,5,Website
+8,P013,Cotton T-Shirt,Clothing,Kannur,3,900,15,2700,2295.0,Debit Card,New,Delivered,6,3,Mobile App
+9,P009,Backpack,Bags,Kannur,1,1600,20,1600,1280.0,Credit Card,Member,Delivered,4,4,Website
+10,P009,Backpack,Bags,Kannur,5,1600,5,8000,7600.0,Debit Card,New,Delivered,3,5,Website
+11,P013,Cotton T-Shirt,Clothing,Thrissur,3,900,0,2700,2700.0,Net Banking,Member,Delivered,4,4,Website
+12,P013,Cotton T-Shirt,Clothing,Kozhikode,4,900,5,3600,3420.0,Credit Card,New,Cancelled,0,3,Marketplace
+13,P014,Denim Jacket,Clothing,Kozhikode,5,2400,15,12000,10200.0,Credit Card,New,Cancelled,0,2,Mobile App
+14,P002,Mechanical Keyboard,Electronics,Kannur,1,2200,5,2200,2090.0,Credit Card,Member,Processing,4,2,Marketplace
+15,P013,Cotton T-Shirt,Clothing,Kottayam,5,900,15,4500,3825.0,Debit Card,Member,Delivered,1,4,Marketplace
+16,P018,Skipping Rope,Fitness,Kochi,3,450,10,1350,1215.0,Debit Card,Returning,Delivered,6,2,Mobile App
+17,P009,Backpack,Bags,Kottayam,5,1600,5,8000,7600.0,UPI,Member,Delivered,5,4,Marketplace
+18,P007,Coffee Mug,Home & Kitchen,Thrissur,2,350,10,700,630.0,Net Banking,Member,Delivered,4,3,Marketplace
+19,P001,Wireless Mouse,Electronics,Kozhikode,1,650,10,650,585.0,Credit Card,New,Delivered,1,2,Marketplace
+20,P016,Yoga Mat,Fitness,Thrissur,1,1100,20,1100,880.0,Credit Card,Member,Processing,3,3,Marketplace
+21,P017,Resistance Bands,Fitness,Thrissur,5,750,15,3750,3187.5,Net Banking,Member,Delivered,4,3,Marketplace
+22,P012,Casual Sandals,Footwear,Thiruvananthapuram,4,1300,20,5200,4160.0,UPI,New,Delivered,1,3,Website
+23,P018,Skipping Rope,Fitness,Thrissur,2,450,20,900,720.0,UPI,New,Delivered,1,2,Website
+24,P011,Running Shoes,Footwear,Thrissur,1,2800,20,2800,2240.0,Debit Card,Member,Processing,2,4,Website
+25,P016,Yoga Mat,Fitness,Thiruvananthapuram,2,1100,15,2200,1870.0,Credit Card,New,Delivered,3,4,Marketplace
+26,P014,Denim Jacket,Clothing,Kannur,4,2400,15,9600,8160.0,UPI,Member,Delivered,6,4,Website
+27,P011,Running Shoes,Footwear,Thrissur,1,2800,5,2800,2660.0,Credit Card,Member,Processing,2,4,Website
+28,P009,Backpack,Bags,Kochi,4,1600,5,6400,6080.0,Cash on Delivery,Member,Delivered,5,4,Website
+29,P001,Wireless Mouse,Electronics,Thrissur,1,650,5,650,617.5,Cash on Delivery,Returning,Processing,4,5,Website
+30,P002,Mechanical Keyboard,Electronics,Kochi,2,2200,15,4400,3740.0,Cash on Delivery,Returning,Processing,6,4,Mobile App
+31,P018,Skipping Rope,Fitness,Thrissur,4,450,5,1800,1710.0,Debit Card,New,Delivered,5,4,Marketplace
+32,P002,Mechanical Keyboard,Electronics,Kochi,3,2200,0,6600,6600.0,Net Banking,Returning,Cancelled,0,3,Marketplace
+33,P002,Mechanical Keyboard,Electronics,Thrissur,5,2200,0,11000,11000.0,UPI,Member,Delivered,2,5,Marketplace
+34,P013,Cotton T-Shirt,Clothing,Thrissur,1,900,20,900,720.0,Net Banking,Member,Delivered,4,2,Marketplace
+35,P017,Resistance Bands,Fitness,Thrissur,3,750,10,2250,2025.0,Debit Card,New,Delivered,6,3,Mobile App
+36,P010,Travel Pouch,Bags,Kochi,4,700,10,2800,2520.0,UPI,Returning,Cancelled,0,2,Marketplace
+37,P003,USB-C Hub,Electronics,Kottayam,5,1400,5,7000,6650.0,Debit Card,New,Delivered,3,3,Website
+38,P010,Travel Pouch,Bags,Kottayam,2,700,15,1400,1190.0,Debit Card,Member,Cancelled,0,4,Website
+39,P018,Skipping Rope,Fitness,Thrissur,3,450,0,1350,1350.0,Debit Card,New,Delivered,2,4,Marketplace
+40,P009,Backpack,Bags,Thrissur,3,1600,20,4800,3840.0,Debit Card,New,Delivered,3,4,Marketplace
+41,P002,Mechanical Keyboard,Electronics,Kozhikode,1,2200,15,2200,1870.0,UPI,New,Delivered,3,4,Website
+42,P006,Water Bottle,Home & Kitchen,Kannur,4,500,20,2000,1600.0,Cash on Delivery,Member,Delivered,6,2,Website
+43,P005,Laptop Stand,Accessories,Kozhikode,5,950,0,4750,4750.0,Net Banking,Member,Delivered,1,3,Mobile App
+44,P010,Travel Pouch,Bags,Kozhikode,3,700,0,2100,2100.0,Credit Card,Member,Delivered,3,2,Marketplace
+45,P018,Skipping Rope,Fitness,Kannur,4,450,20,1800,1440.0,Credit Card,New,Delivered,1,4,Website
+46,P006,Water Bottle,Home & Kitchen,Kannur,3,500,15,1500,1275.0,Credit Card,Returning,Delivered,4,2,Marketplace
+47,P002,Mechanical Keyboard,Electronics,Thrissur,4,2200,5,8800,8360.0,Cash on Delivery,Returning,Delivered,1,3,Website
+48,P007,Coffee Mug,Home & Kitchen,Kozhikode,4,350,10,1400,1260.0,UPI,Returning,Delivered,4,4,Marketplace
+49,P018,Skipping Rope,Fitness,Kochi,3,450,0,1350,1350.0,Debit Card,New,Cancelled,0,2,Mobile App
+50,P004,Bluetooth Speaker,Electronics,Kozhikode,5,1800,15,9000,7650.0,Debit Card,Returning,Cancelled,0,2,Marketplace
+51,P013,Cotton T-Shirt,Clothing,Kozhikode,5,900,5,4500,4275.0,UPI,Member,Processing,7,4,Website
+52,P018,Skipping Rope,Fitness,Thiruvananthapuram,2,450,10,900,810.0,UPI,Member,Delivered,6,3,Marketplace
+53,P004,Bluetooth Speaker,Electronics,Kozhikode,3,1800,20,5400,4320.0,Cash on Delivery,Returning,Processing,5,3,Marketplace
+54,P005,Laptop Stand,Accessories,Kannur,2,950,15,1900,1615.0,Cash on Delivery,Member,Delivered,3,4,Marketplace
+55,P013,Cotton T-Shirt,Clothing,Kozhikode,5,900,0,4500,4500.0,Debit Card,New,Processing,6,4,Marketplace
+56,P011,Running Shoes,Footwear,Thiruvananthapuram,4,2800,15,11200,9520.0,Credit Card,Member,Processing,6,3,Marketplace
+57,P003,USB-C Hub,Electronics,Kannur,3,1400,20,4200,3360.0,Net Banking,Returning,Delivered,3,4,Website
+58,P008,Desk Lamp,Home & Kitchen,Kochi,2,1200,5,2400,2280.0,UPI,New,Processing,7,5,Marketplace
+59,P003,USB-C Hub,Electronics,Kannur,4,1400,15,5600,4760.0,Net Banking,New,Processing,2,4,Mobile App
+60,P005,Laptop Stand,Accessories,Thiruvananthapuram,1,950,0,950,950.0,Credit Card,New,Cancelled,0,2,Mobile App
+61,P018,Skipping Rope,Fitness,Thiruvananthapuram,2,450,0,900,900.0,Credit Card,Returning,Cancelled,0,4,Marketplace
+62,P011,Running Shoes,Footwear,Kannur,4,2800,20,11200,8960.0,Net Banking,Returning,Cancelled,0,3,Mobile App
+63,P016,Yoga Mat,Fitness,Thrissur,4,1100,10,4400,3960.0,Debit Card,Member,Processing,3,3,Marketplace
+64,P015,Sports Cap,Clothing,Thrissur,1,600,10,600,540.0,Debit Card,Returning,Delivered,2,2,Marketplace
+65,P005,Laptop Stand,Accessories,Kannur,2,950,15,1900,1615.0,Credit Card,Member,Delivered,4,4,Website
+66,P011,Running Shoes,Footwear,Thiruvananthapuram,5,2800,15,14000,11900.0,UPI,New,Processing,5,5,Mobile App
+67,P001,Wireless Mouse,Electronics,Thiruvananthapuram,5,650,15,3250,2762.5,UPI,Returning,Delivered,7,5,Mobile App
+68,P014,Denim Jacket,Clothing,Kottayam,5,2400,20,12000,9600.0,Credit Card,Returning,Delivered,4,4,Mobile App
+69,P001,Wireless Mouse,Electronics,Kannur,4,650,10,2600,2340.0,Cash on Delivery,Member,Delivered,5,3,Mobile App
+70,P018,Skipping Rope,Fitness,Kottayam,1,450,15,450,382.5,Net Banking,Member,Delivered,4,4,Website
+71,P005,Laptop Stand,Accessories,Kochi,4,950,5,3800,3610.0,Debit Card,Returning,Delivered,3,4,Website
+72,P011,Running Shoes,Footwear,Thiruvananthapuram,4,2800,10,11200,10080.0,Debit Card,New,Processing,5,4,Website
+73,P002,Mechanical Keyboard,Electronics,Kannur,3,2200,5,6600,6270.0,UPI,Member,Delivered,2,3,Website
+74,P001,Wireless Mouse,Electronics,Thrissur,5,650,5,3250,3087.5,Credit Card,Returning,Delivered,4,3,Marketplace
+75,P009,Backpack,Bags,Kottayam,3,1600,5,4800,4560.0,Net Banking,Member,Delivered,1,3,Website
+76,P001,Wireless Mouse,Electronics,Kannur,3,650,20,1950,1560.0,Cash on Delivery,Returning,Delivered,6,4,Website
+77,P008,Desk Lamp,Home & Kitchen,Kannur,1,1200,10,1200,1080.0,Net Banking,New,Cancelled,0,3,Website
+78,P018,Skipping Rope,Fitness,Kochi,4,450,10,1800,1620.0,Net Banking,Member,Delivered,4,5,Website
+79,P016,Yoga Mat,Fitness,Kozhikode,1,1100,15,1100,935.0,Cash on Delivery,Member,Delivered,6,3,Mobile App
+80,P017,Resistance Bands,Fitness,Kottayam,3,750,20,2250,1800.0,Cash on Delivery,Returning,Processing,3,4,Marketplace
+81,P011,Running Shoes,Footwear,Kozhikode,2,2800,0,5600,5600.0,Cash on Delivery,New,Processing,6,4,Marketplace
+82,P013,Cotton T-Shirt,Clothing,Thiruvananthapuram,3,900,0,2700,2700.0,Debit Card,New,Processing,7,3,Website
+83,P009,Backpack,Bags,Kottayam,3,1600,10,4800,4320.0,Debit Card,Member,Delivered,1,3,Marketplace
+84,P008,Desk Lamp,Home & Kitchen,Kottayam,4,1200,15,4800,4080.0,Credit Card,Member,Processing,4,4,Marketplace
+85,P015,Sports Cap,Clothing,Kozhikode,1,600,0,600,600.0,Credit Card,Returning,Delivered,5,4,Mobile App
+86,P012,Casual Sandals,Footwear,Kottayam,4,1300,20,5200,4160.0,Debit Card,Returning,Cancelled,0,3,Mobile App
+87,P015,Sports Cap,Clothing,Kozhikode,3,600,10,1800,1620.0,Credit Card,New,Delivered,6,2,Mobile App
+88,P018,Skipping Rope,Fitness,Thrissur,2,450,5,900,855.0,Cash on Delivery,Returning,Cancelled,0,4,Marketplace
+89,P010,Travel Pouch,Bags,Kozhikode,1,700,5,700,665.0,Credit Card,Returning,Delivered,6,2,Mobile App
+90,P018,Skipping Rope,Fitness,Kochi,2,450,10,900,810.0,UPI,Member,Delivered,6,3,Marketplace
+91,P016,Yoga Mat,Fitness,Kottayam,1,1100,0,1100,1100.0,Debit Card,Returning,Processing,2,3,Mobile App
+92,P002,Mechanical Keyboard,Electronics,Kochi,3,2200,15,6600,5610.0,UPI,Returning,Processing,6,4,Website
+93,P002,Mechanical Keyboard,Electronics,Kottayam,2,2200,5,4400,4180.0,Debit Card,New,Delivered,7,4,Website
+94,P014,Denim Jacket,Clothing,Kottayam,5,2400,20,12000,9600.0,Credit Card,Member,Processing,3,4,Mobile App
+95,P014,Denim Jacket,Clothing,Kottayam,3,2400,20,7200,5760.0,UPI,Member,Delivered,2,4,Website
+96,P009,Backpack,Bags,Thrissur,1,1600,5,1600,1520.0,Credit Card,Member,Delivered,4,2,Website
+97,P015,Sports Cap,Clothing,Kozhikode,5,600,15,3000,2550.0,UPI,New,Delivered,6,3,Marketplace
+98,P015,Sports Cap,Clothing,Kozhikode,1,600,5,600,570.0,Net Banking,Member,Delivered,5,2,Mobile App
+99,P008,Desk Lamp,Home & Kitchen,Thrissur,2,1200,10,2400,2160.0,UPI,New,Delivered,6,4,Mobile App
+100,P010,Travel Pouch,Bags,Thiruvananthapuram,4,700,0,2800,2800.0,Debit Card,Member,Processing,5,4,Mobile App

@@ -18,7 +18,7 @@ package - which has more than one module
 #                                            STEPS
 *                                           -------
 
-* Identifying the problem ---> collecting thr data(dataset) --->      Pandas            --->       Numpy
+* Identifying the problem ---> collecting the data(dataset) --->      Pandas            --->       Numpy
 #                                                                Analysing the dataset         Get the analysed data
 #                                                                    analysing                   numerical format
 #                                                                   missing vaues
@@ -79,7 +79,7 @@ print(elements.ndim) - to know the dimention of the array
 print(element.dtype) - to know the datatype of the element
 print(element.shape) - it shows no of dimentions , no of rows in each array,no of column
 print(a.reshape((2,5))) - to convert to two dimention array
-print(b.flatten())    - converting 2-d/3-d array into i-d array
+print(b.flatten())    - converting 2-d/3-d array into 1-d array
 a * 2 # each element in array has been multyiply with 2 and return result in a array
 a ** 2 # vector calculation
 a / 2
@@ -157,7 +157,7 @@ np.where(condition) - used to positioning the elements which satisfy the conditi
 
 eg: print(np.where(arr2 > 5))
 
-* It replace the elements from the array those stisfy the condition
+* It replace the elements from the array those satisfy the condition
 
 np.where(condition,value_if_true,value_if_false)
 
